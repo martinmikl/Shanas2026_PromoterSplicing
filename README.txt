@@ -53,6 +53,8 @@ The resulting directory structure should look like
 └── README.md
 ```
 
+Zipped files in the folder "additional" will have to be unzipped before use.
+
 ## Running the analysis
 
 Open the notebook
